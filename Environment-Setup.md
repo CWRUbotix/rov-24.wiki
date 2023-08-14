@@ -31,7 +31,7 @@ sudo apt install curl
 Download the install script
 
 ``` bash
-curl -o install.sh https://raw.githubusercontent.com/cwruRobotics/rov-24/main/surface/surface_main/scripts/ROS2-Install-Humble.sh
+curl -o install.sh https://raw.githubusercontent.com/cwruRobotics/rov-24/main/src/surface/surface_main/scripts/ROS2-Install-Humble.sh
 ```
 
 Run the install script
