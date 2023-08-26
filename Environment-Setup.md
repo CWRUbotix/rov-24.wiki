@@ -16,7 +16,7 @@ Restart your machine
 
 See the official [installation instructions](https://docs.microsoft.com/en-us/windows/wsl/install) for more info.
 ## Download Ubuntu 22.04
-Go to [Ubuntu's website](https://ubuntu.com/download/desktop) and download the latest release of 22.04
+Go to the Microsoft store and download Ubuntu 22.04 
 
 ## ROS 2 Humble
 
