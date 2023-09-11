@@ -6,7 +6,9 @@ The majority of MATE ROV software is written in Python, with a dollop of C++ for
 
 ## OS
 
-Our surface computer runs on Ubuntu. If you already use Ubuntu, skip this section. If you're on a Mac, much badness; talk to your friendly neighborhood software lead about setting up an [Ubuntu USB stick](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos) or installing an [Ubuntu VM](https://siytek.com/ubuntu-mac-virtualbox/). If you're on Windows, do the following to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about):
+Our surface computer runs on Ubuntu 22.04 (Jammy Jellyfish). If you already have Ubuntu Jammy, skip this section. If you're on a Mac, much badness; talk to your friendly neighborhood software lead about setting up an [Ubuntu USB stick](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos) or installing an [Ubuntu VM](https://siytek.com/ubuntu-mac-virtualbox/).
+
+If you're on Windows, consider making a [dual boot](https://www.tomshardware.com/how-to/dual-boot-linux-and-windows-11). Dual boots are a little harder to set up than VMs or WSL, but they make things easier later on. We have a bootable thumb drive you can use for dual booting if you can't make one. If you don't want to dual boot, you can either install a virtual machine or do the following to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about):
 
 Open PowerShell with admin permissions (`⊞ Win` + `s` > type `powershell` > Run as Administrator)
 
@@ -15,8 +17,9 @@ Run `wsl --install`
 Restart your machine
 
 See the official [installation instructions](https://docs.microsoft.com/en-us/windows/wsl/install) for more info.
+
 ## Download Ubuntu 22.04
-Go to the Microsoft store and download Ubuntu 22.04 
+Go to the Microsoft store and download Ubuntu 22.04
 
 ## ROS 2 Humble
 
@@ -46,7 +49,24 @@ If there are failures, try the manual installation.
 
 ### Manual Installation
 
-Open a new Ubuntu terminal (on Windows: `⊞ Win` + `s` > type `ubuntu` > Ubuntu on Windows)
+Open a new Ubuntu terminal (on WSL: `⊞ Win` + `s` > type `ubuntu` > Ubuntu on Windows)
+
+Run the following one at a time to install dependencies:
+```bash
+sudo apt upgrade
+
+sudo apt install git
+sudo apt install curl
+sudo apt install python3-pip
+
+pip install pyserial
+pip install wiringpi
+pip install PyQt6
+pip install pyqtdarktheme
+pip install numpy
+pip install numpy --upgrade
+pip install opencv-python
+```
 
 Run `locale` and make sure the output includes a `LANG=` line with `UTF-8` at the end
 
