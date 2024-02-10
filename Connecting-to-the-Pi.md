@@ -1,8 +1,26 @@
 # Connecting to the Pi
 
-**IMPORTANT: You should either be on the Mac OS or the Windows OS but NOT Linux for these steps.**
+## Connecting over WiFi
+
+Make sure that you are connected to the same network as the pi
+
+In your terminal run the command
+```ssh rov@129.22.141.234```
+
+When prompted enter the password
+
+To test your connection run ```ping google.com```
+If everything works you should get something like
+``` bash 
+PING google.com (142.250.190.142) 56(84) bytes of data.
+64 bytes from ord37s36-in-f14.1e100.net (142.250.190.142): icmp_seq=1 ttl=112 time=10.8 ms
+```
+If you don't get that then this page probably needs to be updated again
+
+
 
 ## Mac tutorial
+**IMPORTANT: You should either be on the Mac OS or the Windows OS but NOT Linux for these steps.**
 
 ### Configuring Network Settings
 
